@@ -1,3 +1,26 @@
+# iPhone 15 Pro — Interactive Website Recreation
+
+A frontend learning project based on the [JavaScript Mastery tutorial](https://youtu.be/kRQbRAJ4-Fs), exploring React, Three.js, GSAP animations, and Tailwind CSS. This is an educational recreation, not an official Apple website or an original Apple product design.
+
+## Run this repository locally
+
+```bash
+git clone https://github.com/AmrBenshi/iphone15-templet.git
+cd iphone15-templet
+npm ci
+npm run dev
+```
+
+Open the URL printed by Vite. Run `npm run build` to build the project. Use a Node.js version compatible with the project dependencies.
+
+## Credits and related links
+
+Original tutorial and reference implementation: [JavaScript Mastery](https://www.youtube.com/@javascriptmastery/videos). Apple branding, product imagery, and other third-party assets belong to their respective owners. The original tutorial documentation is retained below for reference.
+
+[Developer portfolio](https://amr-benshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/amrbenshi)
+
+---
+
 <div align="center">
   <br />
     <a href="https://youtu.be/kRQbRAJ4-Fs" target="_blank">
